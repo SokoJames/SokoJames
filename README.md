@@ -15,8 +15,8 @@ IT personnel under Cybersecurity, interested in Networking, Databases and Ethica
 <a href="https://github.com/sokonalysis/sokonalysis">
   <img src="https://opengraph.githubassets.com/1/sokonalysis/sokonalysis" width="400" />
 </a>
-<a href="https://github.com/SokoJames/nyimbo">
-  <img src="https://opengraph.githubassets.com/1/SokoJames/nyimbo" width="400" />
+<a href="https://sokojames.github.io/nyimbo/">
+  <img src="https://image.thum.io/get/width/600/crop/800/https://sokojames.github.io/nyimbo/" width="400" alt="Nyimbo live site preview" />
 </a>
 
 </b>
